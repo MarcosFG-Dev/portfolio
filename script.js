@@ -13,12 +13,11 @@ function escolher(botao) {
 botoes.forEach((b) => b.addEventListener("click", () => escolher(b)));
 escolher(botoes[0]);
 
-// Avaliações: reais quando existirem; senão, exemplos identificados
-const temReais = AVALIACOES.length > 0;
-$("aviso-exemplos").hidden = temReais;
-(temReais ? AVALIACOES : EXEMPLOS).forEach((a) => {
+// Avaliações de clientes, ou o convite enquanto não houver nenhuma
+$("sem-avaliacoes").hidden = AVALIACOES.length > 0;
+AVALIACOES.forEach((a) => {
   const card = document.createElement("figure");
-  card.className = temReais ? "avaliacao" : "avaliacao exemplo";
+  card.className = "avaliacao";
   const nota = document.createElement("p");
   nota.className = "nota-card";
   nota.setAttribute("role", "img");
@@ -28,7 +27,7 @@ $("aviso-exemplos").hidden = temReais;
   texto.textContent = a.texto;
   const autor = document.createElement("figcaption");
   const quem = document.createElement("strong");
-  quem.textContent = temReais ? a.nome : "Exemplo";
+  quem.textContent = a.nome;
   autor.append(quem, ` ${a.servico}`);
   card.append(nota, texto, autor);
   $("lista-avaliacoes").append(card);

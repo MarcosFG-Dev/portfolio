@@ -56,13 +56,13 @@ h1 { font-size: clamp(2.6rem, 9vw, 7rem); line-height: 1; min-height: 3em; }
 .lista p { margin-top: .4rem; max-width: 30rem; }
 .mais { margin-top: 3.5rem; font-weight: 600; }
 
-.intro { margin-top: 1rem; max-width: 38rem; }
+.convite { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 3rem; margin-top: 1.5rem; }
+.convite p { max-width: 32rem; font-size: 1.15rem; }
 .avaliacoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem; margin-top: 2.5rem; }
+.avaliacoes:empty { display: none; }
 .avaliacao { display: flex; flex-direction: column; gap: 1rem; padding: 1.6rem; background: var(--lilas); border-radius: 4px 20px 20px 20px; }
-.avaliacao.exemplo { background: none; border: 2px dashed #a68cc4; }
 .nota-card { color: var(--roxo); font-size: 1.3rem; line-height: 1; letter-spacing: .1em; }
 figcaption { margin-top: auto; }
-.exemplo strong { background: var(--ipe); padding: .15rem .55rem; border-radius: 5px; margin-right: .3rem; }
 
 .avaliar { background: var(--lilas); }
 .duas { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem 5rem; margin-top: 2.5rem; }
