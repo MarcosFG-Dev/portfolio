@@ -28,7 +28,7 @@ AVALIACOES.forEach((a) => {
   const autor = document.createElement("figcaption");
   const quem = document.createElement("strong");
   quem.textContent = a.nome;
-  autor.append(quem, ` ${a.servico}`);
+  autor.append(quem, `, ${a.servico}`);
   card.append(nota, texto, autor);
   $("lista-avaliacoes").append(card);
 });
