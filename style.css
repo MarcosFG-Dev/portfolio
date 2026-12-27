@@ -56,6 +56,10 @@ h1 { font-size: clamp(2.6rem, 9vw, 7rem); line-height: 1; min-height: 3em; }
 .lista p { margin-top: .4rem; max-width: 30rem; }
 .mais { margin-top: 3.5rem; font-weight: 600; }
 
+.clientes { padding-bottom: 0; }
+.empresas { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 3rem; margin-block: 2rem 1.5rem; font-size: clamp(1.75rem, 4.5vw, 3.25rem); font-weight: 700; line-height: 1.15; color: var(--roxo); }
+.clientes p { font-size: 1.15rem; }
+
 .convite { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 3rem; margin-top: 1.5rem; }
 .convite p { max-width: 32rem; font-size: 1.15rem; }
 .avaliacoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem; margin-top: 2.5rem; }
